@@ -31,6 +31,7 @@ class RecipeCreate(BaseModel):
     ingredients: str = Field(..., examples=["Свекла, картошка, говядина, капуста"])
     description: str = Field(..., examples=["Сварить бульон, добавить овощи..."])
 
+
 class RecipeListOut(BaseModel):
     title: str
     views: int
