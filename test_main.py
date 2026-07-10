@@ -1,9 +1,23 @@
+import pytest_asyncio
+from sqlalchemy.ext.asyncio import create_async_engine
+from main import Base, DATABASE_URL
 import pytest
 from httpx import ASGITransport, AsyncClient
+
 
 from main import app
 
 transport = ASGITransport(app=app)
+
+
+@pytest_asyncio.fixture(autouse=True, scope="function")
+async def setup_db():
+    engine = create_async_engine(DATABASE_URL, echo=False)
+    async with engine.begin() as conn:
+        await conn.run_sync(Base.metadata.create_all)
+    yield
+    async with engine.begin() as conn:
+        await conn.run_sync(Base.metadata.drop_all)
 
 
 @pytest.mark.asyncio
