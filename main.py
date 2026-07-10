@@ -59,7 +59,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="Кулинарная книга", lifespan=lifespan)
 
 
-async def get_session() -> AsyncSession:
+async def get_session() -> AsyncSession:  # type: ignore
     async with AsyncSessionLocal() as session:
         yield session
 
