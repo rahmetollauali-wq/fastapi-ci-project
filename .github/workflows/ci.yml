@@ -20,7 +20,7 @@ jobs:
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install fastapi uvicorn pytest httpx black isort flake8 mypy sqlalchemy aiosqlite
+        pip install fastapi uvicorn pytest httpx black isort flake8 mypy sqlalchemy aiosqlite pytest-asyncio
 
     - name: Format with Black
       run: black --check .
