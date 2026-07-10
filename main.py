@@ -26,11 +26,10 @@ class Recipe(Base):  # type: ignore
 
 
 class RecipeCreate(BaseModel):
-    title: str = Field(..., example="Классический борщ")
-    cooking_time: int = Field(..., example=120)
-    ingredients: str = Field(..., example="Свекла, картошка, говядина, капуста")
-    description: str = Field(..., example="Сварить бульон, добавить овощи...")
-
+    title: str = Field(..., examples=["Классический борщ"])
+    cooking_time: int = Field(..., examples=[120])
+    ingredients: str = Field(..., examples=["Свекла, картошка, говядина, капуста"])
+    description: str = Field(..., examples=["Сварить бульон, добавить овощи..."])
 
 class RecipeListOut(BaseModel):
     title: str
