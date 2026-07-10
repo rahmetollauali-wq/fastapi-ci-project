@@ -1,0 +1,98 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="LanguageDetectionInspection" enabled="false" level="WEAK WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="asgiref" />
+          <option value="attrs" />
+          <option value="blinker" />
+          <option value="certifi" />
+          <option value="cffi" />
+          <option value="charset-normalizer" />
+          <option value="click" />
+          <option value="colorama" />
+          <option value="contourpy" />
+          <option value="cycler" />
+          <option value="DAWG-Python" />
+          <option value="defusedxml" />
+          <option value="Django" />
+          <option value="djangorestframework" />
+          <option value="docopt" />
+          <option value="drf-spectacular" />
+          <option value="emoji" />
+          <option value="feedparser" />
+          <option value="Flask" />
+          <option value="fonttools" />
+          <option value="h11" />
+          <option value="httpie" />
+          <option value="idna" />
+          <option value="inflection" />
+          <option value="itsdangerous" />
+          <option value="Jinja2" />
+          <option value="joblib" />
+          <option value="jsonschema" />
+          <option value="jsonschema-specifications" />
+          <option value="kiwisolver" />
+          <option value="markdown-it-py" />
+          <option value="MarkupSafe" />
+          <option value="matplotlib" />
+          <option value="mdurl" />
+          <option value="multidict" />
+          <option value="nltk" />
+          <option value="numpy" />
+          <option value="outcome" />
+          <option value="packaging" />
+          <option value="Panda3D" />
+          <option value="panda3d-gltf" />
+          <option value="panda3d-simplepbr" />
+          <option value="pandas" />
+          <option value="pillow" />
+          <option value="pycparser" />
+          <option value="Pygments" />
+          <option value="pymorphy2" />
+          <option value="pymorphy2-dicts-ru" />
+          <option value="pyparsing" />
+          <option value="pyperclip" />
+          <option value="PySocks" />
+          <option value="pyTelegramBotAPI" />
+          <option value="python-dateutil" />
+          <option value="PyYAML" />
+          <option value="referencing" />
+          <option value="regex" />
+          <option value="requests" />
+          <option value="requests-toolbelt" />
+          <option value="rich" />
+          <option value="rpds-py" />
+          <option value="scikit-learn" />
+          <option value="scipy" />
+          <option value="screeninfo" />
+          <option value="seaborn" />
+          <option value="selenium" />
+          <option value="setuptools" />
+          <option value="sgmllib3k" />
+          <option value="six" />
+          <option value="sniffio" />
+          <option value="sortedcontainers" />
+          <option value="sqlparse" />
+          <option value="sswg" />
+          <option value="threadpoolctl" />
+          <option value="tqdm" />
+          <option value="trio" />
+          <option value="trio-websocket" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+          <option value="uritemplate" />
+          <option value="urllib3" />
+          <option value="ursina" />
+          <option value="uv" />
+          <option value="websocket-client" />
+          <option value="Werkzeug" />
+          <option value="wordcloud" />
+          <option value="wsproto" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
