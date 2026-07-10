@@ -1,11 +1,9 @@
-import pytest_asyncio
-from sqlalchemy.ext.asyncio import create_async_engine
-from main import Base, DATABASE_URL
 import pytest
+import pytest_asyncio
 from httpx import ASGITransport, AsyncClient
+from sqlalchemy.ext.asyncio import create_async_engine
 
-
-from main import app
+from main import DATABASE_URL, Base, app
 
 transport = ASGITransport(app=app)
 
