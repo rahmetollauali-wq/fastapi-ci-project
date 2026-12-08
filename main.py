@@ -95,6 +95,11 @@ async def get_recipe(recipe_id: int, db: AsyncSession = Depends(get_session)):
     return recipe
 
 
+from admin import router as admin_router  # noqa: E402  # isort: skip
+
+app.include_router(admin_router)
+
+
 if __name__ == "__main__":
     import uvicorn
 
